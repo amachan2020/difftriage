@@ -1,0 +1,41 @@
+{
+  "name": "@difftriage/github-action",
+  "version": "0.1.0",
+  "description": "GitHub Action entrypoint for DiffTriage",
+  "license": "Apache-2.0",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amachan2020/difftriage.git",
+    "directory": "packages/github-action"
+  },
+  "bugs": {
+    "url": "https://github.com/amachan2020/difftriage/issues"
+  },
+  "homepage": "https://github.com/amachan2020/difftriage/tree/main/packages/github-action#readme",
+  "keywords": [
+    "pull-request",
+    "code-review",
+    "diff",
+    "risk",
+    "github-action"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@actions/core": "^3.0.1",
+    "@actions/github": "^9.1.1",
+    "@difftriage/core": "0.1.0"
+  }
+}

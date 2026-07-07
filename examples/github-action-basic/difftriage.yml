@@ -1,0 +1,25 @@
+name: DiffTriage
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: write
+
+jobs:
+  difftriage:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: amachan2020/difftriage@v0
+        with:
+          risk-threshold: high
+          comment: true

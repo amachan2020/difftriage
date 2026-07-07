@@ -1,0 +1,29 @@
+name: DiffTriage (strict)
+
+# Stricter setup: fails the check on medium risk and always posts a comment.
+# Useful for repositories that want a hard gate on risky PRs.
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: write
+
+jobs:
+  difftriage:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: amachan2020/difftriage@v0
+        with:
+          config: difftriage.config.yml
+          risk-threshold: medium
+          comment: true

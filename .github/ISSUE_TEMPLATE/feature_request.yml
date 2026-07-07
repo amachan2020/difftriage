@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest a rule, output format, integration, or workflow improvement.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for shaping DiffTriage.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What review pain or workflow gap would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe the behavior you would like.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Any other approaches you considered?
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution
+      options:
+        - label: I would be interested in contributing this.
+          required: false

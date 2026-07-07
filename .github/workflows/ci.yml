@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - run: npm run action:bundle
+
+      - name: Verify the action bundle is committed and up to date
+        run: |
+          if ! git diff --quiet -- dist/action/index.js; then
+            echo "dist/action/index.js is out of date. Run 'npm run action:bundle' and commit the result."
+            git --no-pager diff --stat -- dist/action/index.js
+            exit 1
+          fi

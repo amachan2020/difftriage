@@ -1,0 +1,48 @@
+{
+  "name": "@difftriage/core",
+  "version": "0.1.0",
+  "description": "Core scanning engine for DiffTriage",
+  "license": "Apache-2.0",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amachan2020/difftriage.git",
+    "directory": "packages/core"
+  },
+  "bugs": {
+    "url": "https://github.com/amachan2020/difftriage/issues"
+  },
+  "homepage": "https://github.com/amachan2020/difftriage/tree/main/packages/core#readme",
+  "keywords": [
+    "pull-request",
+    "code-review",
+    "diff",
+    "risk",
+    "scanner"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "minimatch": "^10.0.1",
+    "yaml": "^2.5.0",
+    "zod": "^3.23.0"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "difftriage",
+  "version": "0.1.0",
+  "description": "PR risk checker CLI for maintainers working in the AI coding era",
+  "license": "Apache-2.0",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amachan2020/difftriage.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/amachan2020/difftriage/issues"
+  },
+  "homepage": "https://github.com/amachan2020/difftriage/tree/main/packages/cli#readme",
+  "keywords": [
+    "pull-request",
+    "code-review",
+    "diff",
+    "risk",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "difftriage": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@difftriage/core": "0.1.0",
+    "commander": "^12.1.0"
+  }
+}

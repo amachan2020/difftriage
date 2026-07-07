@@ -1,0 +1,42 @@
+name: "DiffTriage"
+description: "PR risk checker for maintainers working in the AI coding era"
+author: "DiffTriage"
+
+branding:
+  icon: "shield"
+  color: "blue"
+
+inputs:
+  config:
+    description: "Path to DiffTriage config file"
+    required: false
+    default: "difftriage.config.yml"
+
+  risk-threshold:
+    description: "Risk level that should fail the action"
+    required: false
+    default: "high"
+
+  comment:
+    description: "Whether to create or update a PR comment"
+    required: false
+    default: "true"
+
+  github-token:
+    description: "GitHub token used to comment on pull requests"
+    required: false
+    default: "${{ github.token }}"
+
+outputs:
+  risk:
+    description: "Overall DiffTriage risk level"
+
+  score:
+    description: "Numeric DiffTriage risk score"
+
+  report-path:
+    description: "Path to JSON report"
+
+runs:
+  using: "node24"
+  main: "dist/action/index.js"

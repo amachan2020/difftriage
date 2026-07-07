@@ -1,0 +1,12 @@
+node_modules/
+dist/
+# The GitHub Action bundle must be committed so the action runs from the repo.
+!dist/action/
+!dist/action/index.js
+coverage/
+*.log
+.DS_Store
+difftriage-report.json
+*.tsbuildinfo
+.env
+.env.*

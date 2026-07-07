@@ -1,0 +1,41 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`renderMarkdownReport > produces a stable snapshot for a clean PR 1`] = `
+"<!-- difftriage-report -->
+
+## DiffTriage PR Risk: Low
+
+DiffTriage found 0 review signals in this pull request.
+
+No notable risk signals were detected. Standard review still applies.
+
+_DiffTriage does not replace human review. It helps reviewers focus first._"
+`;
+
+exports[`renderMarkdownReport > produces a stable snapshot for findings 1`] = `
+"<!-- difftriage-report -->
+
+## DiffTriage PR Risk: Medium
+
+DiffTriage found 2 review signals in this pull request.
+
+### Main reviewer focus
+
+1. Remove and rotate any leaked secrets before merge.
+2. Review dependency changes before merge.
+
+### Findings
+
+| Severity | Rule | File | Finding |
+| --- | --- | --- | --- |
+| High | secret_candidate | .env.example | Possible secret-like value found (API_KEY=sk-****abcd) |
+| Medium | dependency_added | package.json | New dependency added: axios |
+
+### Suggested next steps
+
+- Ask the contributor to explain the risky changes.
+- Request tests or manual verification evidence.
+- Review dependency and CI changes before code style details.
+
+_DiffTriage does not replace human review. It helps reviewers focus first._"
+`;

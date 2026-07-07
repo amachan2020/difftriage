@@ -1,0 +1,4 @@
+// Sensitive auth path with no accompanying tests.
+export function login(user: string, password: string): boolean {
+  return user.length > 0 && password.length > 0;
+}
