@@ -1,4 +1,4 @@
-# @difftriage/github-action
+# @amachan2020/difftriage-github-action
 
 GitHub Action entrypoint for DiffTriage.
 

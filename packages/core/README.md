@@ -1,4 +1,4 @@
-# @difftriage/core
+# @amachan2020/difftriage-core
 
 Core scanning engine for DiffTriage.
 

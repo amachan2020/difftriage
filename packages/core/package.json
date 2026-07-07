@@ -1,5 +1,5 @@
 {
-  "name": "@difftriage/core",
+  "name": "@amachan2020/difftriage-core",
   "version": "0.1.0",
   "description": "Core scanning engine for DiffTriage",
   "license": "Apache-2.0",

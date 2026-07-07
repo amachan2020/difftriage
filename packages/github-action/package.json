@@ -1,5 +1,5 @@
 {
-  "name": "@difftriage/github-action",
+  "name": "@amachan2020/difftriage-github-action",
   "version": "0.1.0",
   "description": "GitHub Action entrypoint for DiffTriage",
   "license": "Apache-2.0",
@@ -36,6 +36,6 @@
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@actions/github": "^9.1.1",
-    "@difftriage/core": "0.1.0"
+    "@amachan2020/difftriage-core": "0.1.0"
   }
 }

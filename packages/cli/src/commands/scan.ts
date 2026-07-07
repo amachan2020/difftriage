@@ -9,7 +9,7 @@ import {
   scanRepo,
   type PullRequestMetadata,
   type RiskLevel
-} from "@difftriage/core";
+} from "@amachan2020/difftriage-core";
 
 export interface ScanCommandOptions {
   base: string;

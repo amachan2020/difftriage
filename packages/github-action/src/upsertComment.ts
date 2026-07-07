@@ -1,4 +1,4 @@
-import { COMMENT_MARKER } from "@difftriage/core";
+import { COMMENT_MARKER } from "@amachan2020/difftriage-core";
 import type { GithubClient } from "./githubClient.js";
 
 export interface UpsertParams {

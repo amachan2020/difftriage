@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import { Command } from "commander";
-import { VERSION } from "@difftriage/core";
+import { VERSION } from "@amachan2020/difftriage-core";
 import { runScanCommand, type ScanCommandOptions } from "./commands/scan.js";
 
 const program = new Command();

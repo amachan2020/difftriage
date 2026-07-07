@@ -2,9 +2,9 @@
 
 DiffTriage is a monorepo with three packages:
 
-- `@difftriage/core` — the scanning engine (rules, scoring, reporters).
+- `@amachan2020/difftriage-core` — the scanning engine (rules, scoring, reporters).
 - `difftriage` — the CLI.
-- `@difftriage/github-action` — the GitHub Action entrypoint.
+- `@amachan2020/difftriage-github-action` — the GitHub Action entrypoint.
 
 ## Prerequisites
 

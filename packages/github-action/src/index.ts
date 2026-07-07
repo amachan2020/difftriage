@@ -9,7 +9,7 @@ import {
   scanRepo,
   type PullRequestMetadata,
   type RiskLevel
-} from "@difftriage/core";
+} from "@amachan2020/difftriage-core";
 import { createGithubClient } from "./githubClient.js";
 import { upsertComment } from "./upsertComment.js";
 

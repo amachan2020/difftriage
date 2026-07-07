@@ -6,7 +6,7 @@ export default defineConfig({
     alias: {
       // Resolve the workspace package to source so tests do not depend on a
       // prior build step (tests run before build in CI).
-      "@difftriage/core": fileURLToPath(
+      "@amachan2020/difftriage-core": fileURLToPath(
         new URL("./packages/core/src/index.ts", import.meta.url)
       )
     }

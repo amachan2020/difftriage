@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { COMMENT_MARKER } from "@difftriage/core";
+import { COMMENT_MARKER } from "@amachan2020/difftriage-core";
 import { upsertComment } from "./upsertComment.js";
 import type { GithubClient, IssueComment } from "./githubClient.js";
 

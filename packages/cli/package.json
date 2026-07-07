@@ -33,7 +33,7 @@
     "build": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "@difftriage/core": "0.1.0",
+    "@amachan2020/difftriage-core": "0.1.0",
     "commander": "^12.1.0"
   }
 }
