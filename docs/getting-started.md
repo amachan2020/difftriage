@@ -8,7 +8,7 @@ DiffTriage is a monorepo with three packages:
 
 ## Prerequisites
 
-- Node.js >= 20 (the GitHub Action runs on `node24`).
+- Node.js >= 20 (the GitHub Action runs on `node20`).
 - npm (the repo uses npm workspaces).
 - git (DiffTriage reads diffs via the git CLI).
 

@@ -37,7 +37,7 @@
     "typecheck": "tsc -b --noEmit false packages/core packages/cli packages/github-action",
     "release:verify": "npm run lint && npm test && npm run build && npm run action:bundle",
     "format": "prettier --write .",
-    "action:bundle": "esbuild packages/github-action/src/index.ts --bundle --platform=node --target=node24 --outfile=dist/action/index.js"
+    "action:bundle": "esbuild packages/github-action/src/index.ts --bundle --platform=node --target=node20 --outfile=dist/action/index.js"
   },
   "devDependencies": {
     "@types/node": "^20.14.0",

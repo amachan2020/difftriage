@@ -1,6 +1,6 @@
 # GitHub Action
 
-DiffTriage runs as a JavaScript action on `node24`. It reads the `pull_request`
+DiffTriage runs as a JavaScript action on `node20`. It reads the `pull_request`
 event, scans the diff, writes a JSON report, sets outputs, and creates or
 updates a single PR comment.
 
@@ -22,7 +22,7 @@ jobs:
   difftriage:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 0
           persist-credentials: false
