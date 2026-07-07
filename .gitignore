@@ -1,5 +1,6 @@
 node_modules/
-dist/
+dist/*
+packages/**/dist/
 # The GitHub Action bundle must be committed so the action runs from the repo.
 !dist/action/
 !dist/action/index.js
