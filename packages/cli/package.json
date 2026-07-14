@@ -34,6 +34,6 @@
   },
   "dependencies": {
     "@amachan2020/difftriage-core": "0.1.0",
-    "commander": "^12.1.0"
+    "commander": "^15.0.0"
   }
 }
